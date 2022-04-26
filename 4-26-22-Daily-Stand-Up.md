@@ -24,3 +24,8 @@ Corey Glaze
 * Learned the waterfall method and agile method
 * Intro to Visual code studio
 * No road blocks
+
+Krystal
+*Review SDLC, methods, and frameworks
+*Learn HTML?
+*No roadblocks
