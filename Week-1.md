@@ -1,10 +1,5 @@
 ## 4/26/22 Stand Up
 
-### Name
-* What we completed yesterday
-* What we are going to do today
-* Blockers
-
 ### Trenton
 * Learned Methods and frameworks
 * Learn HTML 
@@ -31,6 +26,60 @@
 * No roadblocks
 
 ## 4/27/22 Stand Up
+
+### Trenton
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Samir
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Elmer
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Corey Glaze
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Krystal
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+## 4/28/22 Stand Up
+
+### Trenton
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Samir
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Elmer
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Corey Glaze
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+### Krystal
+* What I did:
+* What I'm going to do:
+* Blockers:
+
+## 4/29/22 Stand Up
 
 ### Trenton
 * What I did:
