@@ -30,7 +30,7 @@
 * Github, HTML, CSS Lecture
 * No roadblocks
 
-# 4/27/22 Stand Up
+4/27/22 Stand Up
 
 Trenton
 *What I did:
