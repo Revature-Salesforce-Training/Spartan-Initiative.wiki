@@ -1,4 +1,4 @@
-4/26/26 Stand Up
+## 4/26/26 Stand Up
 
 ### Name
 * What we completed yesterday
