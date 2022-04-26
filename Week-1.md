@@ -30,29 +30,29 @@
 * Github, HTML, CSS Lecture
 * No roadblocks
 
-4/27/22 Stand Up
+## 4/27/22 Stand Up
 
-Trenton
+### Trenton
 *What I did:
 *What I'm going to do:
 *Blockers:
 
-Samir
+### Samir
 *What I did:
 *What I'm going to do:
 *Blockers:
 
-Elmer
+### Elmer
 *What I did:
 *What I'm going to do:
 *Blockers:
 
-Corey Glaze
+### Corey Glaze
 *What I did:
 *What I'm going to do:
 *Blockers:
 
-Krystal
+### Krystal
 *What I did:
 *What I'm going to do:
 *Blockers:
