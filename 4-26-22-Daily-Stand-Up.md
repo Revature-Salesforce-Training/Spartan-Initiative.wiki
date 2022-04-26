@@ -5,6 +5,5 @@ Name
 * What we are going to do today
 * Blockers
 
-Samir
-* Went over the SDLC Lecture Notes
-* 
+Trenton
+* Learned Methods and frameworks
