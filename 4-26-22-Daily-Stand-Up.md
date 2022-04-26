@@ -1,6 +1,6 @@
 4/26/26 Stand Up
 
-Name
+## Name
 * What we completed yesterday
 * What we are going to do today
 * Blockers
