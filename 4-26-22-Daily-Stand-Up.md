@@ -9,3 +9,8 @@ Trenton
 * Learned Methods and frameworks
 * Learn HTML 
 * No road blocks as of now
+
+Samir
+* Went over SDLC Lecture Notes
+* Learn HTML
+* No road blocks as of now
