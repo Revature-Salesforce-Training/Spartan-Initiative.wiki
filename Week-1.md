@@ -1,4 +1,4 @@
-## 4/26/26 Stand Up
+## 4/26/22 Stand Up
 
 ### Name
 * What we completed yesterday
@@ -29,3 +29,10 @@
 * Review SDLC, methods, and frameworks
 * Github, HTML, CSS Lecture
 * No roadblocks
+
+## 4/27/22 Stand Up
+
+###Trenton
+What I did:
+What I'm going to do:
+Blockers:
