@@ -27,5 +27,5 @@
 
 ### Krystal
 * Review SDLC, methods, and frameworks
-* Intro to Visual Studio Code
+* Github, HTML, CSS Lecture
 * No roadblocks
