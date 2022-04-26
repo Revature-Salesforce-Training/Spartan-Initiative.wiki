@@ -19,3 +19,8 @@ Elmer
 * Completed orientation and SDLC Lecture
 * HTML and CSS Lecture
 * No road blocks
+
+Corey Glaze
+* Learned the waterfall method and agile method
+* Intro to Visual code studio
+* No road blocks
