@@ -27,5 +27,5 @@ Corey Glaze
 
 Krystal
 * Review SDLC, methods, and frameworks
-* Learn HTML?
+* Learn HTML
 * No roadblocks
