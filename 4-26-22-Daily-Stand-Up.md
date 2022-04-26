@@ -14,3 +14,8 @@ Samir
 * Went over SDLC Lecture Notes
 * Learn HTML
 * No road blocks as of now
+
+Elmer
+* Completed orientation and SDLC Lecture
+* HTML and CSS Lecture
+* No road blocks
