@@ -1,1 +1,1 @@
-Welcome to the spartan-initiative wiki!
+Welcome to the Spartan-Initiative wiki!
