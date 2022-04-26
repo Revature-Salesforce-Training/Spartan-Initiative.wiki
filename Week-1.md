@@ -33,26 +33,26 @@
 ## 4/27/22 Stand Up
 
 ### Trenton
-*What I did:
-*What I'm going to do:
-*Blockers:
+* What I did:
+* What I'm going to do:
+* Blockers:
 
 ### Samir
-*What I did:
-*What I'm going to do:
-*Blockers:
+* What I did:
+* What I'm going to do:
+* Blockers:
 
 ### Elmer
-*What I did:
-*What I'm going to do:
-*Blockers:
+* What I did:
+* What I'm going to do:
+* Blockers:
 
 ### Corey Glaze
-*What I did:
-*What I'm going to do:
-*Blockers:
+* What I did:
+* What I'm going to do:
+* Blockers:
 
 ### Krystal
-*What I did:
-*What I'm going to do:
-*Blockers:
+* What I did:
+* What I'm going to do:
+* Blockers:
