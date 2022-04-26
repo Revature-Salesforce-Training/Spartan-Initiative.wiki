@@ -30,78 +30,78 @@
 ### Trenton
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Samir
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Elmer
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Corey Glaze
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Krystal
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ## 4/28/22 Stand Up
 
 ### Trenton
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Samir
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Elmer
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Corey Glaze
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Krystal
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ## 4/29/22 Stand Up
 
 ### Trenton
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Samir
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Elmer
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Corey Glaze
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
 
 ### Krystal
 * What I did:
 * What I'm going to do:
-* Blockers:
+* Road Blocks:
