@@ -43,9 +43,9 @@
 * Road Blocks: no road blocks
 
 ### Corey Glaze
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Learned Git and Github. Created basic heading and link in VSCode utilizing HTML
+* What I'm going to do: Go more in depth with HTML and start on CSS
+* Road Blocks: No road blocks
 
 ### Krystal
 * What I did: Completed Challenge 1 HTML page, reviewed Github and HTML Lecture Notes
