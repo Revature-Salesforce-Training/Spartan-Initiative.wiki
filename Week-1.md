@@ -48,9 +48,9 @@
 * Road Blocks:
 
 ### Krystal
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Completed Challenge 1 HTML page, reviewed Github and HTML Lecture Notes
+* What I'm going to do: Continue HTML/CSS
+* Road Blocks: Hyperlink broken in HTML page
 
 ## 4/28/22 Stand Up
 
