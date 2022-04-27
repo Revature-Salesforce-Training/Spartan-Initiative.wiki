@@ -38,9 +38,9 @@
 * Road Blocks: I'm still working on better an understanding of git.
 
 ### Elmer
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Learned Git and HTML Basics. Created my first web page with a links to internal and external pages.
+* What I'm going to do: Finish the Git Trailhead and learn CSS
+* Road Blocks: no road blocks
 
 ### Corey Glaze
 * What I did:
