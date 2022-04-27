@@ -33,9 +33,9 @@
 * Road Blocks: None other than curious more on what Salesforce entails 
 
 ### Samir
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Reviewed Git/Github lecture notes, worked on my HTML code.
+* What I'm going to do: Work more on HTML, do more trailhead badges, and study more on git.
+* Road Blocks: I'm still working on better an understanding of git.
 
 ### Elmer
 * What I did:
