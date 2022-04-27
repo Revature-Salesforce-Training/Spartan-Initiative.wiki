@@ -28,9 +28,9 @@
 ## 4/27/22 Stand Up
 
 ### Trenton
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Reviewed Wire-frames, HTML, GIT/GITHUB, and Completed some Trailhead badges
+* What I'm going to do: More HTML, CSS, and Trailheads
+* Road Blocks: None other than curious more on what Salesforce entails 
 
 ### Samir
 * What I did:
