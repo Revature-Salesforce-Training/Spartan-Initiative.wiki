@@ -55,9 +55,9 @@
 ## 4/28/22 Stand Up
 
 ### Trenton
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Started P0, Completed some Trailhead badges, learned HTML, CSS & some JS
+* What I'm going to do: Continue learning CSS, JS, and complete more Badges
+* Road Blocks: None
 
 ### Samir
 * What I did:
