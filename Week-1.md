@@ -39,7 +39,7 @@
 
 ### Elmer
 * What I did: Learned Git and HTML Basics. Created my first web page with a links to internal and external pages.
-* What I'm going to do: Finish the Git Trailhead and learn CSS
+* What I'm going to do: Finish the Git Trailhead, learn CSS and work on P0.
 * Road Blocks: no road blocks
 
 ### Corey Glaze
