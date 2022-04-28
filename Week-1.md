@@ -60,9 +60,9 @@
 * Road Blocks: None
 
 ### Samir
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Finished the p0 wireframe, worked on my website for p0, went over notes.
+* What I'm going to do: Work on my website, do some more trailhead badges, study and work on html, css, and Javascript, and keep working on git.
+* Road Blocks: Still getting the hang of git.
 
 ### Elmer
 * What I did: Continued HTML tutorial, started learning CSS, got introduced to JSON
