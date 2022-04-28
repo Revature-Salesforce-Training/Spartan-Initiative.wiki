@@ -66,7 +66,7 @@
 
 ### Elmer
 * What I did: Continued HTML tutorial, started learning CSS, got introduced to JSON
-* What I'm going to do: Finish CSS tutorial and start with JavaScript. Complete GitHub Basics badge
+* What I'm going to do: Finish CSS tutorial and start with JavaScript. Complete GitHub Basics badge and work on P0.
 * Road Blocks: None
 
 ### Corey Glaze
