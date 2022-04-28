@@ -75,8 +75,8 @@
 * Road Blocks:
 
 ### Krystal
-* What I did: Worked on PO (Completed Wireframe), Practiced HTML, Found API
-* What I'm going to do: Continue CSS, start Javascript lecture
+* What I did: Worked on P0 (Completed Wireframe), Practiced HTML, Found API
+* What I'm going to do: Continue CSS, start learning Javascript 
 * Road Blocks: None at the moment
 
 ## 4/29/22 Stand Up
