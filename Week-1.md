@@ -65,9 +65,9 @@
 * Road Blocks:
 
 ### Elmer
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Continued HTML tutorial, started learning CSS, got introduced to JSON
+* What I'm going to do: Finish CSS tutorial and start with JavaScript. Complete GitHub Basics badge
+* Road Blocks: None
 
 ### Corey Glaze
 * What I did:
