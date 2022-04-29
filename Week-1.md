@@ -82,9 +82,9 @@
 ## 4/29/22 Stand Up
 
 ### Trenton
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Learned more CSS, and lots more Javascript
+* What I'm going to do: continue learning Javascript and use of API 
+* Road Blocks: API key, issues
 
 ### Samir
 * What I did:
