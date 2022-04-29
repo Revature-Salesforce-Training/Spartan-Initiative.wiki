@@ -82,19 +82,19 @@
 ## 4/29/22 Stand Up
 
 ### Trenton
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: implemented the weather api into my webpage
+* What I'm going to do: continue to work on p0, go over js lecture notes
+* Road Blocks: api authentication.
 
 ### Samir
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: went over html & css lecture notes, and worked on implementing an api in my html page
+* What I'm going to do: implement my api into my page.
+* Road Blocks: implementing my api
 
 ### Matt
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: learned js
+* What I'm going to do: work on p0
+* Road Blocks: none
 
 ### Louis
 * What I did: worked on project 0 organization and tags, completely reworked wire frame for p0, changed teams to Spartan Initiative, 
