@@ -87,9 +87,9 @@
 * Road Blocks: API key, issues
 
 ### Samir
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Worked on html page, went over html & css lecture notes, 
+* What I'm going to do: implement an API into my html webpage, study javascript lecternotes
+* Road Blocks: implementing an API
 
 ### Matt
 * What I did:
