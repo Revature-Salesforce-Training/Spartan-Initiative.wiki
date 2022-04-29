@@ -91,17 +91,12 @@
 * What I'm going to do:
 * Road Blocks:
 
-### Elmer
+### Matt
 * What I did:
 * What I'm going to do:
 * Road Blocks:
 
-### Corey Glaze
-* What I did:
-* What I'm going to do:
-* Road Blocks:
-
-### Krystal
+### Louis
 * What I did:
 * What I'm going to do:
 * Road Blocks:
