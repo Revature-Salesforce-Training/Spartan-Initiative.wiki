@@ -82,21 +82,22 @@
 ## 4/29/22 Stand Up
 
 ### Trenton
-* What I did: Learned more CSS, and lots more Javascript
-* What I'm going to do: continue learning Javascript and use of API 
-* Road Blocks: API key, issues
-
-### Samir
-* What I did: Worked on html page, went over html & css lecture notes, 
-* What I'm going to do: implement an API into my html webpage, study javascript lecternotes
-* Road Blocks: implementing an API
-
-### Matt
-* What I did: Learn JS
-* What I'm going to do: p0 Wireframe
-* Road Blocks: none
-
-### Louis
 * What I did:
 * What I'm going to do:
 * Road Blocks:
+
+### Samir
+* What I did:
+* What I'm going to do:
+* Road Blocks:
+
+### Matt
+* What I did:
+* What I'm going to do:
+* Road Blocks:
+
+### Louis
+* What I did: worked on project 0 organization and tags, completely reworked wire frame for p0, changed teams to Spartan Initiative, 
+javascript work and review
+* What I'm going to do:complete project 0, complete 2 more badges in salesforce Trailhead, add API, slideshow
+* Road Blocks: API connections
