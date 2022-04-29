@@ -92,9 +92,9 @@
 * Road Blocks: implementing an API
 
 ### Matt
-* What I did:
-* What I'm going to do:
-* Road Blocks:
+* What I did: Learn JS
+* What I'm going to do: p0 Wireframe
+* Road Blocks: none
 
 ### Louis
 * What I did:
