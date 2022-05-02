@@ -1,17 +1,81 @@
-5/2/21
-Trenton: 
-Y: Continued working on P0, some trailhead as well
-T: clean up P0 and make sure i've hit every mark
-B: adjusting to async await, check fetch/catch
-Matt: 
-Y: worked on p0, implemented fetch api
-T: add form & try-catch block
-B: none
-Louis:
-Y: worked on p0 javascript wireframe, slides
-T: re work CSS, add loop, add try catch
-B: Javascript Nuclear option, rework
-Samir: 
-Y: Worked on my p0, went over notes for the quiz
-T: Take the quiz, work on the presentation portion of p0, and go over today notes.
-B: None
+## 5/2/21
+### Trenton: 
+* Y: Continued working on P0, some trailhead as well
+* T: clean up P0 and make sure i've hit every mark
+* B: adjusting to async await, check fetch/catch
+### Matt: 
+* Y: worked on p0, implemented fetch api
+* T: add form & try-catch block
+* B: none
+### Louis:
+* Y: worked on p0 javascript wireframe, slides
+* T: re work CSS, add loop, add try catch
+* B: Javascript Nuclear option, rework
+### Samir: 
+* Y: Worked on my p0, went over notes for the quiz
+* T: Take the quiz, work on the presentation portion of p0, and go over today notes.
+* B: None
+## 5/3/21
+### Trenton: 
+* Y:
+* T:
+* B:
+## Matt:
+* Y:
+* T:
+* B:
+## Louis: 
+* Y:
+* T:
+* B:
+## Samir:
+* Y:
+* T:
+* B:
+## 5/4/21
+### Trenton:
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
+## 5/5/21
+### Trenton:
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
+## 5/6/21
+### Trenton:
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
