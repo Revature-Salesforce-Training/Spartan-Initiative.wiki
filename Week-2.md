@@ -12,6 +12,6 @@ Y:
 T:
 B:
 Samir: 
-Y:
-T:
-B:
+Y: Worked on my p0, went over notes for the quiz
+T: Take the quiz, work on the presentation portion of p0, and go over today notes.
+B: None
