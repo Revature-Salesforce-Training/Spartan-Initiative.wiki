@@ -8,9 +8,9 @@ Y: worked on p0, implemented fetch api
 T: add form & try-catch block
 B: none
 Louis:
-Y:
-T:
-B:
+Y: worked on p0 javascript wireframe, slides
+T: re work CSS, add loop, add try catch
+B: Javascript Nuclear option, rework
 Samir: 
 Y: Worked on my p0, went over notes for the quiz
 T: Take the quiz, work on the presentation portion of p0, and go over today notes.
