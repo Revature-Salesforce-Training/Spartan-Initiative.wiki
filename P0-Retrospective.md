@@ -2,7 +2,7 @@
 ***
 ## Team Review
 * What went well: Assisting others with JS when issues arose, practice presenting to team more
-* How to continue that success:
+* How to continue that success: Continue our excellent communication through out the team.
 * What didn't go well:
 * How to improve:
 
@@ -31,7 +31,7 @@
 * How to improve:
 
 ### Samir
-* What went well:
-* How to continue that success:
-* What didn't go well:
-* How to improve:
+* What went well: CSS Styling, HTML Code, Implementing an API with JavaScript.
+* How to continue that success: Continue to study and practice what we learn in training.
+* What didn't go well: implementing an extra function that gives the info of 
+* How to improve: Continue to focus my time on the work and to continue to study and learn.
