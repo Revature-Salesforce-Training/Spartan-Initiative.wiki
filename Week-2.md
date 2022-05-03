@@ -33,9 +33,9 @@
 * T: Do my pres. good and go over notes.
 * B: None
 ### Noah:
-* Y:
-* T:
-* B:
+* Y: Complete P0 and work on api
+* T: Complete P0 Presentation
+* B: CSS styling, api roadblocks
 ## 5/4/21
 ### Trenton:
 * Y:
