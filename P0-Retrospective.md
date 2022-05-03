@@ -3,8 +3,8 @@
 ## Team Review
 * What went well: Assisting others with JS when issues arose, practice presenting to team more
 * How to continue that success: Continue our excellent communication through out the team.
-* What didn't go well:
-* How to improve:
+* What didn't go well: try catch blocks, JavaScript.
+* How to improve: practice presenting to team more. Improve website esthetics, research and question instructor. 
 
 ### Trenton
 * What went well: Connecting API, general layout and design, my understanding of the new JS I learned
