@@ -19,10 +19,10 @@
 * How to improve: getting comfortable with the browser development tools
 
 ### Louis
-* What went well:
-* How to continue that success:
-* What didn't go well:
-* How to improve:
+* What went well: The HTML, CSS and JavaScript that has not only been learned but has accelerated my learning process 
+* How to continue that success: continue learning new subjects and PRACTICE the code and parts needed as well to cement  subjects.
+* What didn't go well: the CSS and API connectors were more challenging than expected.
+* How to improve: More time to code to put in practice the material learned instead of simple memorization.
 
 ### Noah
 * What went well:
