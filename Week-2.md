@@ -17,9 +17,9 @@
 * B: None
 ## 5/3/21
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: Finished P0 as best as I could
+* T:complete presentation
+* B: length of presentation
 ## Matt:
 * Y: API & Refactoring
 * T: Nail my presentation!
@@ -29,6 +29,10 @@
 * T:
 * B:
 ## Samir:
+* Y:
+* T:
+* B:
+### Noah:
 * Y:
 * T:
 * B:
@@ -49,6 +53,10 @@
 * Y:
 * T:
 * B:
+### Noah:
+* Y:
+* T:
+* B:
 ## 5/5/21
 ### Trenton:
 * Y:
@@ -66,6 +74,10 @@
 * Y:
 * T:
 * B:
+### Noah:
+* Y:
+* T:
+* B:
 ## 5/6/21
 ### Trenton:
 * Y:
@@ -76,6 +88,10 @@
 * T:
 * B:
 ### Samir:
+* Y:
+* T:
+* B:
+### Noah:
 * Y:
 * T:
 * B:
