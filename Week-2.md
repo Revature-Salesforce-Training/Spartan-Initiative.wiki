@@ -25,9 +25,9 @@
 * T: Nail my presentation!
 * B: Confidence
 ## Louis: 
-* Y:
-* T:
-* B:
+* Y: CSS, Javascript, HTML coding for project 0
+* T:Present project 0, add a badge in trailhead, re scribe notes and lecture points
+* B: where can we get more comprehensive info for quizzes and QC's
 ## Samir:
 * Y: Worked on my pres. and went over notes.
 * T: Do my pres. good and go over notes.
