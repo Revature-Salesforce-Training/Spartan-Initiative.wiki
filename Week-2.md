@@ -21,9 +21,9 @@
 * T:
 * B:
 ## Matt:
-* Y:
-* T:
-* B:
+* Y: API & Refactoring
+* T: Nail my presentation!
+* B: Confidence
 ## Louis: 
 * Y:
 * T:
