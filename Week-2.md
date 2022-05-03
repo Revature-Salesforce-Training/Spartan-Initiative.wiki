@@ -29,9 +29,9 @@
 * T:
 * B:
 ## Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on my pres. and went over notes.
+* T: Do my pres. good and go over notes.
+* B: None
 ### Noah:
 * Y:
 * T:
