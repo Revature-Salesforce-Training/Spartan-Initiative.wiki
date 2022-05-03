@@ -25,10 +25,10 @@
 * How to improve: More time to code to put in practice the material learned instead of simple memorization.
 
 ### Noah
-* What went well:
-* How to continue that success:
-* What didn't go well:
-* How to improve:
+* What went well: HTML & Javascript Code, Figuring out API calls
+* How to continue that success: Continuing to tinker with HTML/CSS/JS and refine any weak areas. Reinforce my strengths
+* What didn't go well: API calls took hours upon hours to figure out, cutting into project time. CSS styling was not the best. Try/catch block was not successful
+* How to improve: Spend more time studying all web dev subjects, figure out how to smoothly integrate HTML/CSS/Js
 
 ### Samir
 * What went well: CSS Styling, HTML Code, Implementing an API with JavaScript.
