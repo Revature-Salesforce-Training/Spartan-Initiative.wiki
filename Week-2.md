@@ -38,9 +38,9 @@
 * B: CSS styling, api roadblocks
 ## 5/4/21
 ### Trenton:
-* Y:
-* T:
-* B:
+* Y: Learned Data Model in Salesforce, completed some trailhead
+* T: continue learning salesforce, get a general idea of P1
+* B: not having a complete understanding of what P1 will look like.
 ### Matt:
 * Y:
 * T:
