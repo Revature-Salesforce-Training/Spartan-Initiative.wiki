@@ -42,9 +42,9 @@
 * T: continue learning salesforce, get a general idea of P1
 * B: not having a complete understanding of what P1 will look like.
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Learned Data Models in Salesforce
+* T: Work on ERD then Trailmix
+* B: none
 ### Louis:
 * Y:
 * T:
