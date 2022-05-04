@@ -46,9 +46,9 @@
 * T: Work on ERD then Trailmix
 * B: none
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:continued sales force information, learned object creation, achieved badge in trailhead, scribes notes, introduction to p1 requirements
+* T: continue Sales force information, begin p1 prep, trailmix continue.
+* B: internet connectivity
 ### Samir:
 * Y: Worked on p1 and finished some trailhead.
 * T: Today continue working on p1, go over notes, and do some some trailheads
