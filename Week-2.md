@@ -54,9 +54,9 @@
 * T: Today continue working on p1, go over notes, and do some some trailheads
 * B: none
 ### Noah:
-* Y:
-* T:
-* B:
+* Y: Learned Data Models in Salesforce, worked through trailmix
+* T: Continue salesforce training
+* B: N/A so far
 ## 5/5/21
 ### Trenton:
 * Y:
