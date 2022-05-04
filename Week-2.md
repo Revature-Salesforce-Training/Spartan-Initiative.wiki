@@ -50,9 +50,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on p1 and finished some trailhead.
+* T: Today continue working on p1, go over notes, and do some some trailheads
+* B: none
 ### Noah:
 * Y:
 * T:
