@@ -19,7 +19,7 @@
 * How to continue that success: Keep practicing building websites.
 * What didn't go well: trouble shooting
 * How to improve: getting comfortable with the browser development tools
-'''
+```
 // Fetch list of upcoming contests
 async function getKontests () {
     resultsBody.innerHTML = '';
@@ -32,7 +32,7 @@ async function getKontests () {
                 let pattern = /NULL/;
                 if (element.status == 'BEFORE' && !pattern.test(element.name) && box.value == element.site) {
                     rowAdder(element);
-'''
+```
 
 ### Louis
 * What went well: The HTML, CSS and JavaScript that has not only been learned but has accelerated my learning process 
