@@ -68,7 +68,7 @@
 * B: N/A
 ### Louis:
 * Y:progressed in trailhead completion.
-* T:trailhead work. Chart Security lecture
+* T:trailhead work. Chart Security lecture,objects, complete draft
 * B: internet connectivity
 ### Samir:
 * Y: Went over User Interface notes, Trailhead, worked on p1
