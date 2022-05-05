@@ -19,7 +19,7 @@
 * How to continue that success: Keep practicing building websites.
 * What didn't go well: trouble shooting
 * How to improve: getting comfortable with the browser development tools
-```
+```javascript
 // Fetch list of upcoming contests
 async function getKontests () {
     resultsBody.innerHTML = '';
