@@ -19,7 +19,7 @@
 * How to continue that success: Keep practicing building websites.
 * What didn't go well: trouble shooting
 * How to improve: getting comfortable with the browser development tools
-```javascript
+```
 // Fetch list of upcoming contests
 async function getKontests () {
     resultsBody.innerHTML = '';
@@ -37,6 +37,12 @@ async function getKontests () {
 ### Louis
 * What went well: The HTML, CSS and JavaScript that has not only been learned but has accelerated my learning process 
 * How to continue that success: continue learning new subjects and PRACTICE the code and parts needed as well to cement  subjects.
+* code I am proud of 
+
+//generate a random number for API to referance a random point
+let rando = Math.floor(Math.random() * (99 - 0) + 0);
+
+
 * What didn't go well: the CSS and API connectors were more challenging than expected.
 * How to improve: More time to code to put in practice the material learned instead of simple memorization.
 
