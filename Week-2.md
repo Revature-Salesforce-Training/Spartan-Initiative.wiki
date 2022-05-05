@@ -63,9 +63,9 @@
 * T: Continue working on trailheads, go over notes(learning objectives) 
 * B: N/A so far
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Data Model Trailmix
+* T: UI Trailmix & ERD
+* B: N/A
 ### Louis:
 * Y:
 * T:
