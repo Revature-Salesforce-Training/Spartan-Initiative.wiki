@@ -67,9 +67,9 @@
 * T: UI Trailmix & ERD
 * B: N/A
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:progressed in trailhead completion.
+* T:trailhead work. Chart Security lecture
+* B: internet connectivity
 ### Samir:
 * Y: Went over User Interface notes, Trailhead, worked on p1
 * T: Go over security, trailhead, work on p1
