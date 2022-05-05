@@ -71,9 +71,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Went over User Interface notes, Trailhead, worked on p1
+* T: Go over security, trailhead, work on p1
+* B: none
 ### Noah:
 * Y:
 * T:
