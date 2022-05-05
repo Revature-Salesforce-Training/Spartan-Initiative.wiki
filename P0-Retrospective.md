@@ -11,6 +11,8 @@
 * How to continue that success: MORE n MORE CSS, learn more JS items for even more dynamic features
 * What didn't go well: layout of tables
 * How to improve:ask for more feedback from team, write down ALL recommendations from trainer as they are given
+![codesnip](https://user-images.githubusercontent.com/61704978/166948042-b30aa502-c551-4a03-b559-8ab89fe921c4.png)
+
 
 ### Matt
 * What went well: The responsive design and dynamic loading of content.
