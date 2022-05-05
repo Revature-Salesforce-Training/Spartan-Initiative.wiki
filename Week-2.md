@@ -75,9 +75,9 @@
 * T: Go over security, trailhead, work on p1
 * B: none
 ### Noah:
-* Y:
-* T:
-* B:
+* Y: Continue salesforce admin trailmix, study lecture notes
+* T: Continue trailmix, work on security in salesforce
+* B: Booted offline 
 ## 5/6/21
 ### Trenton:
 * Y:
