@@ -55,13 +55,13 @@
 * B: none
 ### Noah:
 * Y: Learned Data Models in Salesforce, worked through trailmix
-* T: Continue salesforce training
+* T: Continue Salesforce training
 * B: N/A so far
 ## 5/5/21
 ### Trenton:
-* Y:
-* T:
-* B:
+* Y: Completed lots of trailheads, went over UI and lightning builder with class 
+* T: Continue working on trailheads, go over notes(learning objectives) 
+* B: N/A so far
 ### Matt:
 * Y:
 * T:
