@@ -88,9 +88,9 @@
 * T: Security Super Badge
 * B: none
 ### Samir:
-* Y:
-* T:
-* B:
+* Y:Trailheads, notes, ERD
+* T: Today's notes, trailheads, p1
+* B: none
 ### Louis: 
 * Y:
 * T:
