@@ -84,9 +84,9 @@
 * T: review todays lecture notes, more trailheads
 * B: none as of now
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: ERD
+* T: Security Super Badge
+* B: none
 ### Samir:
 * Y:
 * T:
