@@ -92,6 +92,6 @@
 * T: Today's notes, trailheads, p1
 * B: none
 ### Louis: 
-* Y:
-* T:
-* B:
+* Y:Notes from lecture, Trailhead Security badge progress, ERD p1 rough draft 
+* T: finish requirements for security badge, finish ERD
+* B: Trailhead requirements. hidden sections?, Internet connectivity
