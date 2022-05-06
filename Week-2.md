@@ -80,9 +80,9 @@
 * B: Booted offline 
 ## 5/6/21
 ### Trenton:
-* Y:
-* T:
-* B:
+* Y: Trailheads and study guides
+* T: review todays lecture notes, more trailheads
+* B: none as of now
 ### Matt:
 * Y:
 * T:
@@ -91,7 +91,7 @@
 * Y:
 * T:
 * B:
-### Noah:
+### Louis: 
 * Y:
 * T:
 * B:
