@@ -1,4 +1,4 @@
-# 5/2/22
+## 5/9/22
 ### Trenton: 
 * Y: Studied lecture notes, did trailhead, reviewed some study guides
 * T: quizzes, take notes during lecture
@@ -15,3 +15,71 @@
 * Y: Studied notes and did trailheads
 * T: go over notes and do more trailheads
 * B: none
+## 5/10/22
+### Trenton: 
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
+## 5/11/22
+### Trenton: 
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
+## 5/12/22
+### Trenton: 
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
+## 5/13/22
+### Trenton: 
+* Y:
+* T:
+* B:
+### Matt:
+* Y:
+* T:
+* B:
+### Louis:
+* Y:
+* T:
+* B:
+### Samir:
+* Y:
+* T:
+* B:
