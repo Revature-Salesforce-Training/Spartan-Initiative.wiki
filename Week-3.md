@@ -12,6 +12,6 @@
 * T:
 * B:
 ### Samir: 
-* Y:
-* T:
-* B: 
+* Y: Studied notes and did trailheads
+* T: go over notes and do more trailheads
+* B: none
