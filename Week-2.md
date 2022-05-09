@@ -1,4 +1,4 @@
-## 5/2/21
+## 5/2/22
 ### Trenton: 
 * Y: Continued working on P0, some trailhead as well
 * T: clean up P0 and make sure i've hit every mark
@@ -15,7 +15,7 @@
 * Y: Worked on my p0, went over notes for the quiz
 * T: Take the quiz, work on the presentation portion of p0, and go over today notes.
 * B: None
-## 5/3/21
+## 5/3/22
 ### Trenton: 
 * Y: Finished P0 as best as I could
 * T:complete presentation
@@ -36,7 +36,7 @@
 * Y: Complete P0 and work on api
 * T: Complete P0 Presentation
 * B: CSS styling, api roadblocks
-## 5/4/21
+## 5/4/22
 ### Trenton:
 * Y: Learned Data Model in Salesforce, completed some trailhead
 * T: continue learning salesforce, get a general idea of P1
@@ -57,7 +57,7 @@
 * Y: Learned Data Models in Salesforce, worked through trailmix
 * T: Continue Salesforce training
 * B: N/A so far
-## 5/5/21
+## 5/5/22
 ### Trenton:
 * Y: Completed lots of trailheads, went over UI and lightning builder with class 
 * T: Continue working on trailheads, go over notes(learning objectives) 
@@ -78,7 +78,7 @@
 * Y: Continue salesforce admin trailmix, study lecture notes
 * T: Continue trailmix, work on security in salesforce
 * B: Booted offline 
-## 5/6/21
+## 5/6/22
 ### Trenton:
 * Y: Trailheads and study guides
 * T: review todays lecture notes, more trailheads
