@@ -4,9 +4,9 @@
 * T: quizzes, take notes during lecture
 * B: none
 ### Matt: 
-* Y: 
-* T: 
-* B: 
+* Y: Study notes, trailhead
+* T: quizzes, self assessment
+* B: energy
 ### Louis:
 * Y: 
 * T:
