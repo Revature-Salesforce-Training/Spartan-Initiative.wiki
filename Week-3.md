@@ -8,9 +8,9 @@
 * T: quizzes, self assessment
 * B: energy
 ### Louis:
-* Y: 
-* T:
-* B:
+* Y: note review
+* T: quiz, notes, trailhead badges
+* B: internet Connectivity
 ### Samir: 
 * Y: Studied notes and did trailheads
 * T: go over notes and do more trailheads
