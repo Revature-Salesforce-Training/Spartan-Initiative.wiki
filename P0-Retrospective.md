@@ -57,3 +57,5 @@ let rando = Math.floor(Math.random() * (99 - 0) + 0);
 * How to continue that success: Continue to study and practice what we learn in training.
 * What didn't go well: implementing an extra function that gives the info of 
 * How to improve: Continue to focus my time on the work and to continue to study and learn.
+![p0 code](https://user-images.githubusercontent.com/103462137/167474969-a4a7a0dd-b606-4d6a-9269-fb4a54cace9f.PNG)
+
