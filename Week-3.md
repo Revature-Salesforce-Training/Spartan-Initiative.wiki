@@ -17,9 +17,9 @@
 * B: none
 ## 5/10/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y:Completed Security SuperBadge
+* T: Review lecture notes, prepare for QC, start P1
+* B: where to start on P1
 ### Matt:
 * Y:
 * T:
