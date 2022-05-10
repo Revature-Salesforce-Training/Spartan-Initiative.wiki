@@ -25,9 +25,9 @@
 * T:
 * B:
 ### Louis:
-* Y:
-* T:
-* B:
+* Y: QC preparation, users for P1
+* T: QC preperation, P1 parts
+* B: internet connectivity
 ### Samir:
 * Y: Worked on trailhead
 * T: review notes for QC, work on p1
