@@ -29,9 +29,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on trailhead
+* T: review notes for QC, work on p1
+* B: none
 ## 5/11/22
 ### Trenton: 
 * Y:
