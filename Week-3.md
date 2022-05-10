@@ -21,9 +21,9 @@
 * T: Review lecture notes, prepare for QC, start P1
 * B: where to start on P1
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Reviewed for QC
+* T: Security Super Badger
+* B: none
 ### Louis:
 * Y: QC preparation, users for P1
 * T: QC preperation, P1 parts
