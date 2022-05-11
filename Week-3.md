@@ -42,9 +42,9 @@
 * T: Security Super Badge
 * B: none
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:ERD Rough draft work, user, Inventory tabs
+* T: Trailhead super badge
+* B:Updates windows, Internet Connectivity
 ### Samir:
 * Y: Went over notes, did p1, did trailheads
 * T: go over notes
