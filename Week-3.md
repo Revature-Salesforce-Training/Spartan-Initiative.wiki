@@ -46,9 +46,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Went over notes, did p1, did trailheads
+* T: go over notes
+* B: none
 ## 5/12/22
 ### Trenton: 
 * Y:
