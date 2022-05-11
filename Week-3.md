@@ -38,9 +38,9 @@
 * T:
 * B:
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Update ERD
+* T: Security Super Badge
+* B: none
 ### Louis:
 * Y:
 * T:
