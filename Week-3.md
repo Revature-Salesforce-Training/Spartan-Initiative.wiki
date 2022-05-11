@@ -34,9 +34,9 @@
 * B: none
 ## 5/11/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y:Completed more Trailhead
+* T:Review for QC, do QC, review todays lecture notes, more trailhead
+* B:none
 ### Matt:
 * Y: Update ERD
 * T: Security Super Badge
