@@ -59,9 +59,9 @@
 * T: Security Super Badge
 * B: Playground
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:Security Super Badge
+* T:Security Super Badge, admin badge
+* B: internet connectivity, software compatibility
 ### Samir:
 * Y:
 * T:
