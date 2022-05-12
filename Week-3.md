@@ -63,9 +63,9 @@
 * T:Security Super Badge, admin badge
 * B: internet connectivity, software compatibility
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on notes and super badge
+* T: work on notes and p1
+* B: none
 ## 5/13/22
 ### Trenton: 
 * Y:
