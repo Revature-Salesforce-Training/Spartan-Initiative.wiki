@@ -55,9 +55,9 @@
 * T: continue working on TH and P1, review all week 3 notes
 * B: none
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Security Super Badge
+* T: Security Super Badge
+* B: Playground
 ### Louis:
 * Y:
 * T:
