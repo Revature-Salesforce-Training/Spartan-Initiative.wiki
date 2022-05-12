@@ -51,9 +51,9 @@
 * B: none
 ## 5/12/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: Worked on some trailheads, started P1
+* T: continue working on TH and P1, review all week 3 notes
+* B: none
 ### Matt:
 * Y:
 * T:
