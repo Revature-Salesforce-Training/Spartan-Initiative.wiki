@@ -76,9 +76,9 @@
 * T:
 * B:
 ### Louis:
-* Y:
-* T:
-* B:
+* Y: studied for sales force certification practice tests
+* T: practice test for Sales force, project 1
+* B: internet connectivity
 ### Samir:
 * Y:
 * T:
