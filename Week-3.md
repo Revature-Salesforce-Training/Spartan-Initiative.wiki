@@ -72,9 +72,9 @@
 * T: Study Study Study, take practice tests
 * B: Nervous about ADM Cert
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Security Specialist Super Badge
+* T: roles, profiles, perm sets, sharing
+* B: none
 ### Louis:
 * Y: studied for sales force certification practice tests
 * T: practice test for Sales force, project 1
