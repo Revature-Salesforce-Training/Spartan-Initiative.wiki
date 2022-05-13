@@ -68,9 +68,9 @@
 * B: none
 ## 5/13/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: Studied Study guide, worked on P1 got some guidance from mentor chat
+* T: Study Study Study, take practice tests
+* B: Nervous about ADM Cert
 ### Matt:
 * Y:
 * T:
