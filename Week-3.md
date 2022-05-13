@@ -80,6 +80,6 @@
 * T: practice test for Sales force, project 1
 * B: internet connectivity
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: studied notes and worked on p1
+* T: take practice test and work on p1
+* B: none
