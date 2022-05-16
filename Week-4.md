@@ -12,9 +12,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on P1, studied for exam
+* T: Continue to work on P1 and work on exam
+* B: none
 ## 5/17/22
 ### Trenton: 
 * Y:
