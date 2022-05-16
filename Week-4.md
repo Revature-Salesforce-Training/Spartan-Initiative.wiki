@@ -1,8 +1,8 @@
 ## 5/16/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y:Worked on P1, did some practice tests, few trailheads
+* T: quizzes, review study guide, and review more trailheads
+* B: nerves 
 ### Matt:
 * Y:
 * T:
