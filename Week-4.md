@@ -4,9 +4,9 @@
 * T: quizzes, review study guide, and review more trailheads
 * B: nerves 
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: P1 and reviewed notes
+* T: Implement Security Requirements
+* B: none
 ### Louis:
 * Y:
 * T:
