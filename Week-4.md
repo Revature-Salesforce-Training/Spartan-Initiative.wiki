@@ -8,9 +8,9 @@
 * T: Implement Security Requirements
 * B: none
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:p1 work, note review and flashcard production
+* T: p1 work and Certification review
+* B:internet connectivity
 ### Samir:
 * Y: Worked on P1, studied for exam
 * T: Continue to work on P1 and work on exam
