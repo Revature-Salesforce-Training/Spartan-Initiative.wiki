@@ -29,9 +29,9 @@
 * T:QC P1 final touches, 
 * B:internet connectivity
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: QC Prep, Exam Prep, P1 work
+* T: QC and P1
+* B: Sleep
 ## 5/18/22
 ### Trenton: 
 * Y:
