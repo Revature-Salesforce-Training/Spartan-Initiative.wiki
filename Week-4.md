@@ -17,9 +17,9 @@
 * B: none
 ## 5/17/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: P1 progress, and passed a Practice test
+* T: Finish as much P1 possible, study, schedule cert exam
+* B:none
 ### Matt:
 * Y:
 * T:
