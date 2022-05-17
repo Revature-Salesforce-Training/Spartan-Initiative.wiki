@@ -21,9 +21,9 @@
 * T: Finish as much P1 possible, study, schedule cert exam
 * B:none
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: Practice Test
+* T: p1
+* B: none
 ### Louis:
 * Y:
 * T:
