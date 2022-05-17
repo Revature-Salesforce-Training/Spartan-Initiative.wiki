@@ -25,9 +25,9 @@
 * T: p1
 * B: none
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:QC preparation, P1 work leads and Opportunities
+* T:QC P1 final touches, 
+* B:internet connectivity
 ### Samir:
 * Y:
 * T:
