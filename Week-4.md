@@ -38,9 +38,9 @@
 * T:
 * B:
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: p1, flows
+* T: study for cert
+* B: time
 ### Louis:
 * Y:
 * T:
