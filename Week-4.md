@@ -51,9 +51,9 @@
 * B: Sleep, sleep, and sleep
 ## 5/19/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y:P1, practice tests, study guide
+* T: presentation, study like mad, pray
+* B: certain peripheral requirements/time
 ### Matt:
 * Y:
 * T:
