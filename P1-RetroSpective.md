@@ -36,3 +36,10 @@
 **How I plan to improve:** I plan on making a schedule that will help me with my time management issue.
 
 ## Matt
+**What I did Right:** Coming up with an order to complete tasks, so that items were available for other items that depended on them.
+
+**How to continue my success:** Continue learning the fine details of Salesforce.
+
+**What I did wrong:** Not put a high enough priority on the project.
+
+**How I plan to improve:** Give projects a higher priority.
