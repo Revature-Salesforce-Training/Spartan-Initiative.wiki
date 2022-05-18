@@ -43,7 +43,7 @@
 * B: time
 ### Louis:
 * Y:Project 1 
-* T:project 1 presentation
+* T:project 1 presentation, ADM Certification Prep
 * B:power loss, internet connectivity
 ### Samir:
 * Y: Worked on P1
