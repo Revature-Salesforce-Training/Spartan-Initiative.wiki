@@ -46,9 +46,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Worked on P1
+* T: Present p1 and study for adm exam 
+* B: Sleep, sleep, and sleep
 ## 5/19/22
 ### Trenton: 
 * Y:
