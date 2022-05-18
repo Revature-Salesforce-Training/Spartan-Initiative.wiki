@@ -42,9 +42,9 @@
 * T: study for cert
 * B: time
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:Project 1 
+* T:project 1 presentation
+* B:power loss, internet connectivity
 ### Samir:
 * Y: Worked on P1
 * T: Present p1 and study for adm exam 
