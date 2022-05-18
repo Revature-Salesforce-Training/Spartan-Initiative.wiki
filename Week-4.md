@@ -34,9 +34,9 @@
 * B: Sleep
 ## 5/18/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: P1, practice tests, study guide
+* T: presentation, study like mad, pray
+* B:certain peripheral requirements/time
 ### Matt:
 * Y: p1, flows
 * T: study for cert
@@ -51,9 +51,9 @@
 * B: Sleep, sleep, and sleep
 ## 5/19/22
 ### Trenton: 
-* Y:P1, practice tests, study guide
-* T: presentation, study like mad, pray
-* B: certain peripheral requirements/time
+* Y:
+* T: 
+* B: 
 ### Matt:
 * Y:
 * T:
