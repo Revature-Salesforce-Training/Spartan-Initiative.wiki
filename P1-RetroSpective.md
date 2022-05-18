@@ -9,6 +9,13 @@
 
 **How we can improve**: Moving forward we plan on meeting more often for projects so we can talk about what we need to get done for the project. We also understand that time management is a big issue with our projects, so we plan on dividing the work for the projects moving forward. This will make our team much more efficient and will produce higher quality work. 
 ## Trenton
+****What I did Right:**** Asking relevant questions about the project as a whole. I really wanted to understand what I was doing even before I started. I started with parts that I felt I could do 100% before starting parts that were a bit more difficult. I just wanted to get the ball rolling and then decide where I needed help. I asked for help when I felt I needed it. Team,trainer, and even mentor. 
+
+**How I can continue my success:** Continue playing around with the playground, and do more trailheads
+
+**What I did wrong:** I tried to work on the project and do quizzes/trailheads simultaneously, when I should have used mono-attention and just focused on one thing at a time  
+
+**How I plan to improve:** Use a frankin timesheet to map out my time and give myself limits on what I am working on as to not get 'burnt out'
 
 ## Louis
 ****What Went Right****Performing the security and data modeling for the project was not only satisfying but was also extremely helpful in future efforts.
