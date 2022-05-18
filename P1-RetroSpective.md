@@ -11,6 +11,13 @@
 ## Trenton
 
 ## Louis
+****What Went Right****Performing the security and data modeling for the project was not only satisfying but was also extremely helpful in future efforts.
+
+***Pitfalls****Was distracted by QC and quiz preparation that helped with conceptual knowledge and did little to help me actually complete the assignment. 
+
+****How to build on My Success**** Some practice coupled with guided practice on the lightning app accelerated the understanding and proficiency. Going forward will work more on hands on work as well as guided practice.
+
+
 
 ## Samir
 ****What I did Right:**** I felt that I was able to do my task I was assigned relatively well and a lot of stuff was making more sense as I continued to work on the project.
