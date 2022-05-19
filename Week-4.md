@@ -63,9 +63,9 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Presented p1, studied , and worked on trailheads
+* T: study for ADM exam, work on trailheads
+* B: None
 ## 5/20/22
 ### Trenton: 
 * Y:
