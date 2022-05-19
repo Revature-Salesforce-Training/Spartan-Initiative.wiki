@@ -59,9 +59,9 @@
 * T: Take ADM certification
 * B: Nerves
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:Certification Test Preparation, Trailhead Badges, Practice Certification Exams, Work on P2
+* T:Certification Test Preparation
+* B: internet connectivity(all it does is renew my resolve so succeed)
 ### Samir:
 * Y: Presented p1, studied , and worked on trailheads
 * T: study for ADM exam, work on trailheads
