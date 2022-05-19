@@ -51,9 +51,9 @@
 * B: Sleep, sleep, and sleep
 ## 5/19/22
 ### Trenton: 
-* Y:
-* T: 
-* B: 
+* Y: presented P1, studied
+* T: Take ADM certification
+* B: Nerves
 ### Matt:
 * Y:
 * T:
