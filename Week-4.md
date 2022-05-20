@@ -72,9 +72,9 @@
 * T:
 * B:
 ### Matt:
-* Y:
-* T:
-* B:
+* Y: ADM Cert
+* T: Trailhead
+* B: none
 ### Louis:
 * Y:
 * T:
