@@ -68,9 +68,9 @@
 * B: None
 ## 5/20/22
 ### Trenton: 
-* Y:
-* T:
-* B:
+* Y: ADM Cert
+* T: Trailhead, assist team in prep
+* B: none
 ### Matt:
 * Y: ADM Cert
 * T: Trailhead
