@@ -80,6 +80,6 @@
 * T:
 * B:
 ### Samir:
-* Y:
-* T:
-* B:
+* Y: Study for ADM, Trailheads
+* T: Study for ADM, trailheads
+* B: none
