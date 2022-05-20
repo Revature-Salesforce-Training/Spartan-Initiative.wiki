@@ -76,9 +76,9 @@
 * T: Trailhead
 * B: none
 ### Louis:
-* Y:
-* T:
-* B:
+* Y:Took practice tests and studied certification prep material
+* T:study certification material, take certification test and pray
+* B: internet connectivity 
 ### Samir:
 * Y: Study for ADM, Trailheads
 * T: Study for ADM, trailheads
