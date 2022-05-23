@@ -4,9 +4,9 @@
 - T: Learn Apex, study today's notes. Maybe review notes for tomorrows lecture. 
 - B: None
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Developer Beginner Trailhead
+- T: Learn Apex, create flashcards
+- B: Salesforce Extension Pack
 ### Samir
 - Y: Took the cert exam, did trailheads
 - T: Go over apex and notes
