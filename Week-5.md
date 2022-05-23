@@ -8,9 +8,9 @@
 - T: 
 - B: 
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: Took the cert exam, did trailheads
+- T: Go over apex and notes
+- B: none
 ### Louis
 - Y: 
 - T: 
