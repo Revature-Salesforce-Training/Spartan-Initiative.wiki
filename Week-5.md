@@ -1,8 +1,8 @@
 ## 5/23/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: Studied with team, did some trailheads for SuperBadges
+- T: Learn Apex, study today's notes. Maybe review notes for tomorrows lecture. 
+- B: None
 ### Matt
 - Y: 
 - T: 
