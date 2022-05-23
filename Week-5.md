@@ -12,9 +12,9 @@
 - T: Go over apex and notes
 - B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: Practiced trailheads
+- T: introduction to Apex and notes information
+- B: internet connectivity
 ## 5/24/22
 ### Trenton
 - Y: 
