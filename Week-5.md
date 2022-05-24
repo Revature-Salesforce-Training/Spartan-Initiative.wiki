@@ -29,9 +29,9 @@
 - T: Do more apex
 - B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: completed Apex intro badge and notes
+- T: continue notes, Complete next level Apex Badge and code practice 
+- B: Internet Connectivity
 ## 5/25/22
 ### Trenton
 - Y: 
