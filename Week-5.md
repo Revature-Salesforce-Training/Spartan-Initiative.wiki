@@ -17,9 +17,9 @@
 - B: internet connectivity
 ## 5/24/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: Apex Intro, Trailheads
+- T: Continue with apex, reviews today's notes, more Trailheads
+- B: back hurts a little bit
 ### Matt
 - Y: 
 - T: 
