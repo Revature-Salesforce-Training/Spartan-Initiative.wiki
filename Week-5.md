@@ -25,9 +25,9 @@
 - T: 
 - B: 
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: Did trailheads and studied notes
+- T: Do more apex
+- B: none
 ### Louis
 - Y: 
 - T: 
