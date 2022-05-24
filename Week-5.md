@@ -21,9 +21,9 @@
 - T: Continue with apex, reviews today's notes, more Trailheads
 - B: back hurts a little bit
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Apex Intro, Trailheads
+- T: continue with Apex & Trailheads
+- B: None
 ### Samir
 - Y: Did trailheads and studied notes
 - T: Do more apex
