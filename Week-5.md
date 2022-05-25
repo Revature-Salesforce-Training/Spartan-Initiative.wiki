@@ -34,9 +34,9 @@
 - B: Internet Connectivity
 ## 5/25/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: SOQL, SOSL, reviewed notes
+- T: Portfolio call, review notes today
+- B: would like more practice with SOQL
 ### Matt
 - Y: 
 - T: 
