@@ -38,9 +38,9 @@
 - T: Portfolio call, review notes today
 - B: would like more practice with SOQL
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Home Page
+- T: Reports & Dashboards
+- B: None
 ### Samir
 - Y: studied notes and worked on p2
 - T: go over notes, do trailheads, and continue work on p2
