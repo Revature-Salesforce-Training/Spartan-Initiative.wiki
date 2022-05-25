@@ -46,8 +46,8 @@
 - T: go over notes, do trailheads, and continue work on p2
 - B: none
 ### Louis
-- Y: 
-- T: 
+- Y: trailhead badges, notes review, project 2
+- T: portfolio, badges, project 2
 - B: 
 ## 5/26/22
 ### Trenton
