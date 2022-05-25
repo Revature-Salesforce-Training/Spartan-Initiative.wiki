@@ -42,9 +42,9 @@
 - T: 
 - B: 
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: studied notes and worked on p2
+- T: go over notes, do trailheads, and continue work on p2
+- B: none
 ### Louis
 - Y: 
 - T: 
