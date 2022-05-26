@@ -63,8 +63,8 @@
 - T: 
 - B: 
 ### Louis
-- Y: Object Oriented principles notes, Flows in project 2 
-- T: badges, notes, project 2 flows completion
+- Y: Read part of the Object Oriented principles notes, began work on Flows in project 2 
+- T: continue work with trailhead badges, notes, and complete project 2 flow.
 - B: internet connectivity
 ## 5/27/22
 ### Trenton
