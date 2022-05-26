@@ -55,9 +55,9 @@
 - T: new notes for today's lesson, do trailheads for apex and soql
 - B: none
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Reports and Dashboards
+- T: Reports and Dashboards
+- B: Records and Time
 ### Samir
 - Y: Learned more about Apex, Did more trailheads
 - T: Do more apex and study more
