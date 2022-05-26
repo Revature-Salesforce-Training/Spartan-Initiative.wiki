@@ -59,9 +59,9 @@
 - T: 
 - B: 
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: Learned more about Apex, Did more trailheads
+- T: Do more apex and study more
+- B: none
 ### Louis
 - Y: Read part of the Object Oriented principles notes, began work on Flows in project 2 
 - T: continue work with trailhead badges, notes, and complete project 2 flow.
