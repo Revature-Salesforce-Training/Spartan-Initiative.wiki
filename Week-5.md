@@ -51,9 +51,9 @@
 - B: 
 ## 5/26/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: talked about OOP
+- T: new notes for today's lesson, do trailheads for apex and soql
+- B: none
 ### Matt
 - Y: 
 - T: 
