@@ -63,9 +63,9 @@
 - T: 
 - B: 
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: Object Oriented principles notes, Flows in project 2 
+- T: badges, notes, project 2 flows completion
+- B: internet connectivity
 ## 5/27/22
 ### Trenton
 - Y: 
