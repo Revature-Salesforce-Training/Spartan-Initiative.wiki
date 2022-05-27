@@ -85,8 +85,8 @@
 - B: Internet Connectivity
 ### Reis
 * Y: Kanban card created. Apex principles reviewed. Notecards for declarative automation created.
-* T:
-* B:
+* T: I'll continue to prepare for PD1 and App Builder exams 18 days from today.
+* B: Daughter's birthday will be June 25th. Will be hosting 100+ people.
 ### Charles
 * Y: Completed modules
 * T: Complete week 5 material
