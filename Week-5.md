@@ -72,9 +72,9 @@
 - T: more trailheads, read notes, FoF
 - B: need more general practice 
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Intro to Triggers
+- T: Apex Testing
+- B: none
 ### Samir
 - Y: Did some apex, trailheads, and went over notes
 - T: Keep going over apex, more trailheads, and notes
