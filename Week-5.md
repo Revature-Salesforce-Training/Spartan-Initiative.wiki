@@ -84,7 +84,7 @@
 - T: Continue Apex work and notes, Project 2 work 
 - B: Internet Connectivity
 ### Reis
-* Y:
+* Y: Kanban card created. Apex principles reviewed. Notecards for declarative automation created.
 * T:
 * B:
 ### Charles
