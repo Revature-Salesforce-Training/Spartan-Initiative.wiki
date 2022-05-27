@@ -68,9 +68,9 @@
 - B: internet connectivity
 ## 5/27/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: intro to triggers, did some trailheads, got help from teams
+- T: more trailheads, read notes, FoF
+- B: need more general practice 
 ### Matt
 - Y: 
 - T: 
