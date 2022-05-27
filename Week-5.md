@@ -88,6 +88,6 @@
 * T:
 * B:
 ### Charles
-* Y: 
-* T:
-* B:
+* Y: Completed modules
+* T: Complete week 5 material
+* B: none
