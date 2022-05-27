@@ -76,10 +76,18 @@
 - T: 
 - B: 
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: Did some apex, trailheads, and went over notes
+- T: Keep going over apex, more trailheads, and notes
+- B: none
 ### Louis
 - Y: 
 - T: 
 - B: 
+### Reis
+-Y:
+-T:
+-B:
+### Charles
+-Y:
+-T:
+-B:
