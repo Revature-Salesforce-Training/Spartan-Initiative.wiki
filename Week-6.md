@@ -43,7 +43,7 @@
 ### Reis
 - Y:
 - T:
--B:
+- B:
 ### Charles
 - Y:
 - T:
@@ -68,7 +68,7 @@
 ### Reis
 - Y:
 - T:
--B:
+- B:
 ### Charles
 - Y:
 - T:
@@ -93,7 +93,7 @@
 ### Reis
 - Y:
 - T:
--B:
+- B:
 ### Charles
 - Y:
 - T:
