@@ -80,9 +80,9 @@
 - T: Keep going over apex, more trailheads, and notes
 - B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: Notes Apex, project 2 work
+- T: Continue Apex work and notes, Project 2 work 
+- B: Internet Connectivity
 ### Reis
 * Y:
 * T:
