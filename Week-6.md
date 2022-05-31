@@ -8,9 +8,9 @@
 - T: 
 - B: 
 ### Samir
-- Y:
-- T:
-- B: 
+- Y: Studied for the adm cert.
+- T: Work on apex and p2
+- B: none
 ### Louis
 - Y: 
 - T: 
