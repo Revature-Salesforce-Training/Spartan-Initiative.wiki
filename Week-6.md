@@ -20,9 +20,9 @@
 - T: Add more conditional logic to the Case trigger, and subsequently add to its test class. 
 - B: I did all of that independently (meaning without contribution from another group member) which is different than I'm accustomed to. It's also less fun if I'm being honest. I genuinely believe that I took it easy this weekend and relaxed more than I usually do. 
 ### Charles
-- Y: 
-- T:
-- B:
+- Y: I finished week 5 material, studied for QC
+- T: Get ready for week 6 material
+- B: None
 ## 6/1/22
 ### Trenton
 - Y:
