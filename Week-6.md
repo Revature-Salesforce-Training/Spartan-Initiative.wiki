@@ -4,9 +4,9 @@
 - T: QC, Quizzes, content
 - B: time
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: Studied Notes
+- T: Ace some QC
+- B: None
 ### Samir
 - Y: Studied for the adm cert.
 - T: Work on apex and p2
