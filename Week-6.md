@@ -1,8 +1,8 @@
 ## 5/31/22
 ### Trenton
-- Y:
-- T:
-- B: 
+- Y: Studied and did some TrailHead badges 
+- T: QC, Quizzes, content
+- B: time
 ### Matt
 - Y: 
 - T: 
