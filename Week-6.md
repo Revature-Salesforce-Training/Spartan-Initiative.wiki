@@ -16,9 +16,9 @@
 - T: 
 - B: 
 ### Reis
-- Y:
-- T:
-- B:
+- Y: Completed my 73rd and 74th trailhead badges. Viewed and took notes on David Liu's Apex Academy 1 & 2. Reviewed Curriculum Notes and made flashcards in prep for PD1 and App Builder exams in 15 days. Wrote and styled visualforce page (using Salesforce Design System) with a custom controller and associated with custom tab in production org. Wrote two API integrations with external web services -- one with its core logic written in Apex as per requirements -- test class with 100% code coverage -- and one written in Javascript to create external objects for marketing/reporting purposes. Schedule triggered flow works on bulk collection variable to send email to opportunities associated with a specific campaign via their related Contact. Learned how to create some pretty cool surveys within Salesforce. 
+- T: Add more conditional logic to the Case trigger, and subsequently add to its test class. 
+- B: I did all of that independently (meaning without contribution from another group member) which is different than I'm accustomed to. It's also less fun if I'm being honest. I genuinely believe that I took it easy this weekend and relaxed more than I usually do. 
 ### Charles
 - Y: 
 - T:
