@@ -45,9 +45,9 @@
 - T:
 - B:
 ### Charles
-- Y:
-- T:
-- B:
+- Y: I finished week 5 tests and QC
+- T: Get ready for week 6 material, study for admin cert
+- B: None
 ## 6/2/22
 ### Trenton
 - Y:
