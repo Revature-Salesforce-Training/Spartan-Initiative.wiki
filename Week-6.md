@@ -33,9 +33,9 @@
 - T: Web to Lead
 - B: Use case for autolaunch flow
 ### Samir
-- Y:
-- T:
-- B: 
+- Y: worked on p2.
+- T: continue work on p2 and study
+- B: none
 ### Louis
 - Y: The auto flow section of project 2 is being expanded upon to allow for input of data and records will be referenced to sum the amount of parts and components to buy. notes, QC Quizzes.
 - T: Triggers, Visual Force
