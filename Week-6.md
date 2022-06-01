@@ -25,9 +25,9 @@
 - B: None
 ## 6/1/22
 ### Trenton
-- Y:
-- T:
-- B: 
+- Y:Quizzes, QC, P2, TrailHead, Helped louis with a flow
+- T:Dynamic Apex, P2, TrailHead, Study cloud
+- B:Time
 ### Matt
 - Y: Reports, Dashboard, Autolaunch flow
 - T: Web to Lead
