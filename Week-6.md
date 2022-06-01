@@ -45,9 +45,9 @@
 - T: Get an excellent start on on the Visualforce material.
 - B: must pick up my daughter from school today.
 ### Charles
-- Y:
-- T:
-- B:
+- Y: I finished week 5 material, studied for QC
+- T: Get ready for admin cert, work on project
+- B: None
 ## 6/2/22
 ### Trenton
 - Y:
