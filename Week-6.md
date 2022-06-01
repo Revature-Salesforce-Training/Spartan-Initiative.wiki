@@ -41,9 +41,9 @@
 - T: Triggers, Visual Force
 - B: Internet Connectivity
 ### Reis
-- Y:
-- T:
-- B:
+- Y: Set up a meeting after work for Charles, Samir, and I to work on Opportunity Path and the Approval process
+- T: Get an excellent start on on the Visualforce material.
+- B: must pick up my daughter from school today.
 ### Charles
 - Y:
 - T:
