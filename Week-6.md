@@ -37,17 +37,17 @@
 - T:
 - B: 
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: The auto flow section of project 2 is being expanded upon to allow for input of data and records will be referenced to sum the amount of parts and components to buy. notes, QC Quizzes.
+- T: Triggers, Visual Force
+- B: Internet Connectivity
 ### Reis
 - Y:
 - T:
 - B:
 ### Charles
-- Y: I finished week 5 tests and QC
-- T: Get ready for week 6 material, study for admin cert
-- B: None
+- Y:
+- T:
+- B:
 ## 6/2/22
 ### Trenton
 - Y:
