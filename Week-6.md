@@ -50,29 +50,29 @@
 - B: None
 ## 6/2/22
 ### Trenton
-- Y:
-- T:
-- B: 
+- Y: REST API, the trailhead, P2, 
+- T: review Aysnc notes, 
+- B: time
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: reports and dash p2,
+- T: work on web to web-to-lead
+- B: none
 ### Samir
-- Y:
-- T:
-- B: 
+- Y: opp path for p2
+- T: hopes for visualforce review today, if so work on p2
+- B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: worked on trigger, researched triggers & integration, did trailheads & notes
+- T: review notes and trailheads for today
+- B: internet connectivity,
 ### Reis
 - Y: Almost completed my 75th badge -- Building a Experience Cloud Site
 - T: Get good with Visualforce and work with group members on their custom controllers
-- B:Daughter's birthday party matters.
+- B: Daughter's birthday party matters.
 ### Charles
-- Y:
-- T:
-- B:
+- Y: worked on p2, reviewed notes
+- T: review todays notes, and make flashcards, work on more p2
+- B: time for it all 
 ## 6/3/22
 ### Trenton
 - Y:
