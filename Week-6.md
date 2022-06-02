@@ -66,9 +66,9 @@
 - T: 
 - B: 
 ### Reis
-- Y:
-- T:
-- B:
+- Y: Almost completed my 75th badge -- Building a Experience Cloud Site
+- T: Get good with Visualforce and work with group members on their custom controllers
+- B:Daughter's birthday party matters.
 ### Charles
 - Y:
 - T:
