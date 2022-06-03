@@ -16,7 +16,7 @@ Lovers of technology, engineers, scientists, want to research droids.
 - Campaign Interaction
 
 1) Trade show event sign up (Reis)
-2) Mission Statement (Louis)
+2) FAQ (Louis)
 3) Photo Gallery (Samir)
     - Details Button
     - Associate Records w/ Photos
@@ -27,4 +27,12 @@ Lovers of technology, engineers, scientists, want to research droids.
 6) Contact Page (Matt)
     - Web to Lead
     - Web to Case
+
+## Alt - Share Holder Site (TBD)
+1) Login / Registration
+2) Profile Editor
+3) Survey
+4) Product List
+5) Quantitative Data / Profits?
+6) Qualitative Data
 
