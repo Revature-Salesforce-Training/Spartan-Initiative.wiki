@@ -12,15 +12,19 @@ Lovers of technology, engineers, scientists, want to research droids.
 ## Project Requirements
 - each team member has a page
 - pages interact w/ Salesforce
-- Use Apex to implement features
+- Use Apex to implement features (custom controllers or controller extension)
 - Campaign Interaction
 
-1) Trade show event sign up
-2) Mission Statement
-3) Photo Gallery
-4) Product List
-5) Home Page
-6) Contact Page
+1) Trade show event sign up (Reis)
+2) Mission Statement (Louis)
+3) Photo Gallery (Samir)
+    - Details Button
+    - Associate Records w/ Photos
+4) Product List (Trenton)
+    - Read Parts__c and Components__c
+5) Home Page & Login (Charles)
+    - Login
+6) Contact Page (Matt)
     - Web to Lead
     - Web to Case
 
