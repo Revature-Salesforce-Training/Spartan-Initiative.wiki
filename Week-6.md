@@ -75,26 +75,26 @@
 - B: time for it all 
 ## 6/3/22
 ### Trenton
-- Y:
-- T:
-- B: 
+- Y: Visualforce trailhead, group challenge, reviewed notes
+- T: start visualforce page p2
+- B: time and internet
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: web-to-lead, visualforce challenge
+- T: visual-force P2, triggers
+- B: none
 ### Samir
-- Y:
-- T:
-- B: 
+- Y: Worked on visualforce page, studying for ADM
+- T: More visualforce, maybe experience site
+- B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: Reviewed Apex curriculum, Apex trail badge, P2 Trigger
+- T: Retake ADM
+- B: Internet
 ### Reis
-- Y:
-- T:
-- B:
+- Y: PD1 Practice Exam, Experience Cloud, Visualforce Chart
+- T: Something unrelated to Experience Cloud
+- B: Personal
 ### Charles
-- Y:
-- T:
-- B:
+- Y: Group Challenge, Visualforce Trailheah, Quizlet Flash cards
+- T: P2
+- B: Time
