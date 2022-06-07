@@ -25,29 +25,29 @@
 - B: time management
 ## 6/7/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: Quizzes, P2 work, trailhead some notes
+- T: help where needed, polish p2, QC
+- B: time
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: visualforce pages
+- T: working on p2, work on platform events or assist,
+- B: none
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: finished gallery,
+- T: qc, review notes, powerpoint
+- B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: quizzes, QnA page and trigger  page
+- T: get through QC today
+- B: trigger page issues
 ### Reis
-- Y: 
-- T: 
-- B: 
+- Y: finished tradeshow visualforce page, 
+- T: worked on case trigger
+- B: dev console issues
 ### Charles
-- Y: 
-- T: 
-- B: 
+- Y: worked on homepage, 
+- T: finish everything else today , move code to the org, create tab
+- B: dev console issues
 ## 6/8/22
 ### Trenton
 - Y: 
