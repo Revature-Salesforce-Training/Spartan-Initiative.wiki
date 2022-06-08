@@ -17,16 +17,16 @@
 * **How I can improve:** Utilize the project management tools we have available and direct more time towards implementing features. I should also schedule more time for refactoring and reflecting on my work.
 
 ##  **Louis' Retrospective:**
+* **What I did right:** Met the objectives of the Project and gained a better understanding of how all the different subjects that we have been instructed in work together to make a functioning product. Had the joyful and encouraging attitude that a team needs for optimal outcome. I have made excellent progress in reducing overthinking.
+* **How I can continue my success:** More practice with the subject matter, more frequent communication with the team, and learn at a faster rate so as to put the material to use more effectively 
+* **What I did bad:** Details and sophistication in programming. I did not have as deep an understanding of the material as the rest of the team and this caused my work to be displayed as far more simple and lack elaborate details that I have command of now. I also put too much emphasis of following the lead of a single group member rather than encouraging the input of other members. I also did not communicate as clearly as I should have and this led to difficulties in project presentation.   
+* **How I can improve:** Be more firm in both communication and preparation. Allow myself more practice with all aspects of the program to achieve a more well rounded collaboration to the future projects.  
+
+##  **Charles' Retrospective:**
 * **What I did right:**
 * **How I can continue my success:**
 * **What I did bad:**
 * **How I can improve:**
-
-##  **Charles' Retrospective:**
-* **What I did right:** i was able to communicate and finish parts assigned to me. i finished my visualforce page by writing all the code for the page, making sure the code was working properly, making sure that is the output was what was needed.
-* **How I can continue my success:** Working as a team taught me success is in team work, even when the task seems impossible. The ability to keep trying and continue working as a team gave me confidence for future projects.
-* **What I did bad:** Small delays in my work resulted in a backlog of work, which led to stress, frustration and a feeling of being overwhelmed. I learned that I need to manage my own time better and be more organized so that I can meet deadlines without having to rush or let tasks slip through the cracks.
-* **How I can improve:** I can improve by better managing my time and having a clear goal of what I want to accomplish throughout the week, as well as communicating with my team on tasks we are all working on together.
 
 ##  **Reis' Retrospective:**
 * **What I did right:** Getting off to a strong start. While not joining the group until a week after the project starting, 
