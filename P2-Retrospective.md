@@ -1,14 +1,14 @@
 # **Team Retrospective:**
-* **What we did right:**
-* **How we can continue my success:**
-* **What we did bad:**
+* **What we did right:** 
+* **How we can continue my success:** 
+* **What we did bad:** 
 * **How we can improve:**
 
 ##  **Trenton's Retrospective:**
-* **What I did right:**
-* **How I can continue my success:**
-* **What I did bad:**
-* **How I can improve:**
+* **What I did right:** Talking with the team, trying to follow up on how people were doing and if they needed help
+* **How I can continue my success:** start with getting a better understanding of how this will all flow together
+* **What I did bad:** planning on just meeting expectations but I should plan on exceeding them
+* **How I can improve:** try and get the team to talk more than we did to ensure we are all the same page rather than have individuals create their own aspects and try and find a way to fit them into the grand scheme of things
 
 ##  **Matt's Retrospective:**
 * **What I did right:** I believe I was able to help others when I could. The work I did on the Admin side I think went well.
