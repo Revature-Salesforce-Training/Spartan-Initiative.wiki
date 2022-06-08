@@ -50,29 +50,29 @@
 - B: dev console issues
 ## 6/8/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: completed more slides on the presentation
+- T: present
+- B: team communication
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: worked on trigger and tests
+- T: present
+- B: none
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: finished trigger, touched up on p2
+- T: finsih p2, notes
+- B: team
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: finished portfolio, trigger, notes for p2, info on new topics
+- T: presentation and assigned slides
+- B: internet and communication
 ### Reis
-- Y: 
-- T: 
-- B: 
+- Y: created his own slides, and separate presentation
+- T: present
+- B: making p2 work
 ### Charles
-- Y: 
-- T: 
-- B: 
+- Y: worked on visualforce page, 
+- T: focus on material
+- B: time
 ## 6/9/22
 ### Trenton
 - Y: 
