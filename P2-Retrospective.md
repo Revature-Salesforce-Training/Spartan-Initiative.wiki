@@ -1,3 +1,6 @@
+* **Team Retrospective:**
+
+
 * **Trenton's Retrospective:**
 
 
@@ -15,5 +18,3 @@
 
 * **Samir's Retrospective:**
 
-
-* **Team Retrospective:**
