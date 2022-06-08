@@ -1,5 +1,5 @@
 # **Team Retrospective:**
-(Team Jamboard Retrospective)[https://jamboard.google.com/d/1T6825Ml0cST2nbGgkkxB1o8AlfAc2k8z4TKMbDXsU1o/edit?usp=sharing]
+[Team Jamboard Retrospective](https://jamboard.google.com/d/1T6825Ml0cST2nbGgkkxB1o8AlfAc2k8z4TKMbDXsU1o/edit?usp=sharing)
 
 ##  **Trenton's Retrospective:**
 * **What I did right:** Talking with the team, trying to follow up on how people were doing and if they needed help
