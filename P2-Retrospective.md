@@ -29,10 +29,23 @@
 * **How I can improve:**
 
 ##  **Reis' Retrospective:**
-* **What I did right:**
-* **How I can continue my success:**
+* **What I did right:** Getting off to a strong start. While not joining the group until a week after the project starting, 
+I jumped in with enthusiasm, questions, and ideas, and even spent the entire three-day weekend working nearly every single waking minute
+on, among other tasks I completed, what was undoubtedly the most challenging programmatic task in the entire assignment: The external API integration. This was a prudent starting point as it wouldn't interfere with the group's data model. The same thing with the Schedule triggered, cross-object flow operating on a collection to send emails.
+
+On my first day I brought clear, concise, and open communication regarding how our collaborative tools could be leveraged to provide a variety of benefits to any cohesive effort between individuals working remotely. I brought detailed, foundational ideas to inform the context and vision for the entire use case/business process as an alternative to the piecemeal, feature-based design approach I immediately recognized as my new team's approach.
+
+I made time for my teammates when asked. I raised questions repeatedly when necessary, and tried to build an exciting product that all individual contributors could breathe imagination into from the very start because after two decades of working in the real world, I've learned that's where togetherness on a project must begin if you're to achieve something special, meaning our group started at a significant disadvantage due to the addition of new team members after the foundational aspects of the project were completed.
+
+* **How I can continue my success:** 
+I'm just maintaining all-day, every-day as autopilot. I love this work. Any divergence would require a concerted effort on my part, and/or a significant degree of undermining (which though unlikely, is certainly a possibility).
+
 * **What I did bad:**
+Incrementally, I gave up on this group's interest or ability to produce a user experience that was special. I deemed that the ship was not worth turning around. While this was bad. It wasn't so much the consequence of anyone in the group, but was rather baked-into-the-cake once the tough choice by the leadership of our batch was made.
+
 * **How I can improve:**
+I got off to a strong start, but my start was necessarily late in the process. Unless groups change again after project work has begun 
+this situation will not happen like this again. Additionally, I believe that I can also communicate more effectively and more frequently to the group that "group communication" means public communication occurring in channels that all group members are a part of, not private communication with only some of the group. 
 
 ##  **Samir's Retrospective:**
 * **What I did right:** I felt that I did well on the the declarative and programmatic side of the project. 
