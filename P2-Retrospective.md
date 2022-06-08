@@ -23,10 +23,10 @@
 * **How I can improve:** Be more firm in both communication and preparation. Allow myself more practice with all aspects of the program to achieve a more well rounded collaboration to the future projects.  
 
 ##  **Charles' Retrospective:**
-* **What I did right:**
-* **How I can continue my success:**
-* **What I did bad:**
-* **How I can improve:**
+* **What I did right:** i was able to communicate and finish parts assigned to me. i finished my visualforce page by writing all the code for the page, making sure the code was working properly, making sure that is the output was what was needed.
+* **How I can continue my success:** Working as a team taught me success is in team work, even when the task seems impossible. The ability to keep trying and continue working as a team gave me confidence for future projects.
+* **What I did bad:** Small delays in my work resulted in a backlog of work, which led to stress, frustration and a feeling of being overwhelmed. I learned that I need to manage my own time better and be more organized so that I can meet deadlines without having to rush or let tasks slip through the cracks.
+* **How I can improve:** I can improve by better managing my time and having a clear goal of what I want to accomplish throughout the week, as well as communicating with my team on tasks we are all working on together.
 
 ##  **Reis' Retrospective:**
 * **What I did right:** Getting off to a strong start. While not joining the group until a week after the project starting, 
