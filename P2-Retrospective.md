@@ -2,7 +2,8 @@
 
 
 ##  **Trenton's Retrospective:**
-
+* What I did right:
+* What 
 
 ##  **Matt's Retrospective:**
 
