@@ -1,20 +1,20 @@
-* **Team Retrospective:**
+# **Team Retrospective:**
 
 
-* **Trenton's Retrospective:**
+##  **Trenton's Retrospective:**
 
 
-* **Matt's Retrospective:**
+##  **Matt's Retrospective:**
 
 
-* **Louis' Retrospective:**
+##  **Louis' Retrospective:**
 
 
-* **Charles' Retrospective:**
+##  **Charles' Retrospective:**
 
 
-* **Reis' Retrospective:**
+##  **Reis' Retrospective:**
 
 
-* **Samir's Retrospective:**
+##  **Samir's Retrospective:**
 
