@@ -95,9 +95,9 @@
 - T: continue practice for study for pd1, maybe more aura
 - B: none
 ### Charles
-- Y: 
-- T: 
-- B: 
+- Y: finished p2 presentation
+- T: study for pd1
+- B: none
 ## 6/10/22
 ### Trenton
 - Y: 
