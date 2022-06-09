@@ -75,25 +75,25 @@
 - B: time
 ## 6/9/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: presented, trailheads, reviewed lecture notes
+- T: take notes for today, review trailheads
+- B: tired today
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: presented, did some package trailheads, 
+- T: study aura
+- B: none
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: presented, trailheads, 
+- T: review aura and notes, aura trailheads
+- B: none
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: presented, did adm prep, reviews, did retrospective and reflection
+- T: more adm, and looking to review aura notes, want more exp badges
+- B: internet
 ### Reis
-- Y: 
-- T: 
-- B: 
+- Y: completed github push for p2, 
+- T: continue practice for study for pd1, maybe more aura
+- B: none
 ### Charles
 - Y: 
 - T: 
