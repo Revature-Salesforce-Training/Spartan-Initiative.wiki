@@ -100,26 +100,26 @@
 - B: none
 ## 6/10/22
 ### Trenton
-- Y: 
-- T: 
-- B: 
+- Y: aura notes, did some aura trailheads,
+- T: finish big aura trailhead, work on hackathon
+- B: practice
 ### Matt
-- Y: 
-- T: 
-- B: 
+- Y: worked on aura, 
+- T: will do more library better this weekend
+- B: none
 ### Samir
-- Y: 
-- T: 
-- B: 
+- Y: did the challenges, reviewed notes 
+- T: more challenges, trailheads, hackathon
+- B: none
 ### Louis
 - Y: studied and coded with Aura
 - T: focus on ADM cert prep and need badges 
 - B: internet connectivity
 ### Reis
-- Y: 
-- T: 
-- B: 
+- Y: studied aura comps, all content in aura app (SVG or things in documentation) configurable in LAB
+- T: continue studying and learning about lightning comp framework
+- B: sad about his daughter leaving 1st
 ### Charles
-- Y: 
-- T: 
-- B: 
+- Y: review notes, made flashcards
+- T: trailheads,
+- B: no blockers
