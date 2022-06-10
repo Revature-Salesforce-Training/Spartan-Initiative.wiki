@@ -112,9 +112,9 @@
 - T: 
 - B: 
 ### Louis
-- Y: 
-- T: 
-- B: 
+- Y: studied and coded with Aura
+- T: focus on ADM cert prep and need badges 
+- B: internet connectivity
 ### Reis
 - Y: 
 - T: 
