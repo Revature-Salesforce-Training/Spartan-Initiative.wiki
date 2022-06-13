@@ -1,8 +1,8 @@
 ## 6/13
 # Trenton:
-Yesterday:
-today:
-blockers:
+### Yesterday:
+### today:
+### blockers:
 # Reis:
 # Samir:
 # Matt:
