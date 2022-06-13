@@ -2,28 +2,42 @@
 # Trenton:
 ### Yesterday:
 Studied previous lectures and studied trailheads. Learned more about Aura tags
-### today: going to perform quizzes
-### blockers: none
+### today: 
+going to perform quizzes
+### blockers: 
+none
 # Reis:
-### Yesterday:Finished 80th trailhead. Studied and learned more about Aura basics.
-### today:continue Aura studies and Quizzes
-### blockers: got 2 kittens
+### Yesterday:
+Finished 80th trailhead. Studied and learned more about Aura basics.
+### today:
+Continue Aura studies and Quizzes
+### blockers: 
+Got 2 kittens
 # Samir:
-### Yesterday:Studied notes and previous lectures.
-### today:prepared quizzes, and practiced trailheads. 
-### blockers: blockers, internet connectivity
+### Yesterday:
+Studied notes and previous lectures.
+### today:
+Prepared quizzes, and practiced trailheads. 
+### blockers:
+ Internet connectivity
 # Matt:
-### Yesterday:studied trailheads and make progress. 
-### today: perform assignments, and succeed at quizzes
-### blockers: Having difficulties with package based quick starter.
+### Yesterday:
+Studied trailheads and made progress in Aura knowledge. 
+### today: 
+Perform assignments, and succeed at quizzes
+### blockers: 
+Having difficulties with package based quick starter.
 # Charles:
 ### Yesterday:
 ### today:
 ### blockers:
 # Louis:
-### Yesterday:Studied Aura and got trailheads. 
-### today:take Quizzes and perform assignments. Prepare for QC
-### blockers:internet connectivity.
+### Yesterday:
+Studied Aura and got trailheads. 
+### today:
+Take Quizzes and perform assignments. Prepare for QC
+### blockers:
+Internet connectivity.
 
 ## 6/14
 # Trenton:
