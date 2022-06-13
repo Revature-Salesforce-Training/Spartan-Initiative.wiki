@@ -28,9 +28,9 @@ Perform assignments, and succeed at quizzes
 ### blockers: 
 Having difficulties with package based quick starter.
 # Charles:
-### Yesterday:
-### today:
-### blockers:
+### Yesterday: trailheads
+### today: more trailheads,study
+### blockers: none
 # Louis:
 ### Yesterday:
 Studied Aura and got trailheads. 
