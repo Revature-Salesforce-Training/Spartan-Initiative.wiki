@@ -1,6 +1,7 @@
 ## 6/13
 # Trenton:
-### Yesterday:Studied previous lectures and studied trailheads. Learned more about Aura tags
+### Yesterday:
+Studied previous lectures and studied trailheads. Learned more about Aura tags
 ### today: going to perform quizzes
 ### blockers: none
 # Reis:
